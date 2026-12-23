@@ -117,17 +117,6 @@ Set the password as an environment variable instead of storing it in plain text:
 export NEXUS_PASSWORD='your-admin-password'
 ```
 
-Optionally, encrypt passwords with Maven instead:
-
-```bash
-mvn --encrypt-master-password     # save output in ~/.m2/settings-security.xml
-mvn --encrypt-password            # paste output into <password> in settings.xml
-```
-
-> The `<id>` values here **must exactly match** the `<id>` values in `pom.xml`.
-
----
-
 ## 5. Configure the project `pom.xml`
 
 Add a `<distributionManagement>` section:
